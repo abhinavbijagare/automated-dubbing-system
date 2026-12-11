@@ -1,0 +1,6 @@
+yt-dlp>=2025.1.1
+faster-whisper>=1.0.3
+edge-tts>=6.1.12
+numpy>=1.26
+# optional, only for --polish (Claude translation):
+anthropic>=0.40
