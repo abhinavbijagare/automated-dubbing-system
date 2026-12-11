@@ -68,27 +68,4 @@ The track is built in a disk-backed array so a 2-hour video needs little RAM.
 - Very fast speakers can force the 1.45x cap, causing slight drift that recovers at pauses.
 - Sites change often: if yt-dlp fails, run `pip install -U yt-dlp` (it may also need Deno or Node.js installed).
 
-## Submission checklist
-1. Run on a ~30 min video and a ~2 h video (GPU strongly recommended: Colab/Kaggle free T4 works).
-   Note the `processing_time` from each `_report.json`.
-2. Upload both dubbed outputs to Google Drive -> "Anyone with the link can view".
-3. Record a 2-minute walkthrough (suggested script below) and upload it the same way.
-4. Email careers@idealabsdigital.com with: for each video, source link + dubbed link + processing time;
-   the walkthrough link; and the code (GitHub link or zip).
 
-### 2-minute walkthrough script
-- 0:00 Problem and one-line result (play 10 s of a dub next to the original).
-- 0:20 Architecture: the 7 steps above, one sentence each.
-- 1:00 Decisions: faster-whisper, sentence merging, atempo with cap, stream-copy mux, caching/resume.
-- 1:40 Limitations and what you would do next (diarization + XTTS voice cloning).
-
-### Email template
-> Subject: Automated Video Dubbing Assignment - <Your Name>
->
-> Hi team, my submission:
-> - 30 min video: source <link> | dubbed <link> | processed in <time>
-> - 2 h video: source <link> | dubbed <link> | processed in <time>
-> - Walkthrough (2 min): <link>
-> - Code: <GitHub link>
->
-> Thanks, <Name>
